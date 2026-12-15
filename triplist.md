@@ -44,6 +44,6 @@ Bike Trip along the border region of Poland, Czech Republic, and Germany -
 [map](https://umap.openstreetmap.fr/en/map/plczde-bike-trip_1434150)
 
 ### [Katterat–Katterjåkk](https://licoriceonroute.github.io/report/report-Katterat–Katterjåkk_2026.html)
-#### 26.07.2026-04.08.2026 - Narvik, Norway / Lappland, Sweden
+#### 26.07.2026-04.08.2026 - Nordland, Norway / Lappland, Sweden
 Hiking Trip through the arctic border mountains of Norway and Sweden - 
 [map](https://umap.openstreetmap.fr/en/map/katteratkatterjakk_1442024)
